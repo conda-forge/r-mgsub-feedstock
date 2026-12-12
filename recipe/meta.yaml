@@ -3,7 +3,7 @@
 
 package:
   name: r-mgsub
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 65217ae359c8aa3c2d72f23d8c846bf5f2d7a7a97c4f1beff4cac56e6854695a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
